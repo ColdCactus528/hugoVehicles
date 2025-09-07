@@ -19,14 +19,11 @@ python3 -m http.server --directory public 8080
 # Windows
 py -3 -m http.server --directory public 8080
 
-После этого вы сможете открыть в браузере: http://localhost:8080
-
 # сборка через Docker
 docker build -t hugo-json .
 docker run --rm -p 8080:80 hugo-json
-
-После этого вы сможете открыть в браузере: http://localhost:8080
 ```
+После этого вы сможете открыть в браузере: http://localhost:8080
 
 📂 Доступные эндпоинты
 
