@@ -1,3 +1,63 @@
+# Hugo JSON Test
+
+Проект для генерации JSON-файлов с помощью **Hugo (v0.92.2)**.  
+Данные берутся из папки `data/` (`brands`, `models`, `vehicles`),  
+а шаблоны — из `themes/hugo-test/layouts/partials/data/`.
+
+---
+
+## 🚀 Запуск
+
+### Локально
+```bash
+# сборка сайта
+hugo -s ./ --themesDir themes
+
+# запуск простого web-сервера
+# Linux/Mac
+python3 -m http.server --directory public 8080
+# Windows
+py -3 -m http.server --directory public 8080
+
+После этого вы сможете открыть в браузере: http://localhost:8080
+
+# сборка через Docker
+docker build -t hugo-json .
+docker run --rm -p 8080:80 hugo-json
+
+После этого вы сможете открыть в браузере: http://localhost:8080
+```
+
+📂 Доступные эндпоинты
+
+http://localhost:8080/data/brands/index.json
+
+http://localhost:8080/data/models/index.json
+
+http://localhost:8080/data/models-in-stock/index.json
+
+http://localhost:8080/data/vehicles-mazda/index.json
+
+http://localhost:8080/data/vehicles-renault/index.json
+
+http://localhost:8080/data/vehicles-2024/index.json
+
+ℹ️ Описание
+
+brands — список брендов
+
+models — все модели, отсортированные по position
+
+models-in-stock — только модели, по которым есть автомобили в наличии
+
+vehicles-mazda — автомобили бренда Mazda
+
+vehicles-renault — автомобили бренда Renault
+
+vehicles-2024 — автомобили 2024 года выпуска
+
+---
+
 ### Добро пожаловать в тестовое задание!
 Результат выполнения данного тестового задания
 позволят нам оценить навыки работы с документацией,
