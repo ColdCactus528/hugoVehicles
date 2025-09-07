@@ -1,0 +1,42 @@
+{{- $brands   := partial "utils/get-data" "brands" -}}
+{{- $models   := partial "utils/get-data" "models" -}}
+{{- $vehicles := partial "utils/get-data" "vehicles" -}}
+
+{{- $brandName := dict -}}
+{{- range $brands -}} {{- $brandName = merge $brandName (dict .id .data.name) -}} {{- end -}}
+{{- $modelName := dict -}}
+{{- range $models -}} {{- $modelName = merge $modelName (dict .id .data.name) -}} {{- end -}}
+
+{{- $out := slice -}}
+{{- range $vehicles -}}
+  {{- if eq (int .data.year) 2024 -}}
+    {{- $bid := "" -}}
+    {{- with .data.brand -}}
+      {{- if isset . "id" -}}
+        {{- $bid = printf "%v" (index . "id") -}}
+      {{- else -}}
+        {{- $bid = printf "%v" . -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- $mid := "" -}}
+    {{- with .data.model -}}
+      {{- if isset . "id" -}}
+        {{- $mid = printf "%v" (index . "id") -}}
+      {{- else -}}
+        {{- $mid = printf "%v" . -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- $b := or (index $brandName $bid) $bid -}}
+    {{- $m := or (index $modelName $mid) $mid -}}
+    {{- $out = $out | append (dict
+          "name"  (printf "%s %s" $b $m)
+          "color" .data.color
+          "year"  .data.year
+          "price" .data.price
+        ) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $out | jsonify -}}

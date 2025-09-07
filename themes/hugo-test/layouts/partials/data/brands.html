@@ -1,0 +1,10 @@
+{{- $brandsData := partial "utils/get-data" "brands" -}}
+{{- $output := slice -}}
+{{- range $brandsData -}}
+    {{- $brandInfo := (dict
+        "id" .id
+        "name" .data.name
+    ) -}}
+    {{- $output =  $output|append $brandInfo -}}
+{{- end -}}
+{{- $output | jsonify -}}

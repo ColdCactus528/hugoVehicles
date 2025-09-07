@@ -1,0 +1,2451 @@
+footeradd:
+    - identifier: terms-condition
+      pageRef: content/cbv2mnqeibkma4bqcarg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: terms-condition
+        link:
+            id: cbv2mnqeibkma4bqcarg
+            collectionid: web_pages
+            disabled: false
+        menu: footeradd
+        menu_identifier: footeradd/terms-condition
+        path: footeradd/terms-condition
+        title: Правовая информация
+        weight: 100
+      title: Правовая информация
+      weight: 100
+links:
+    - identifier: find-dealer
+      pageRef: content/cbuu8c2eibkma4bpqqpg.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: location
+            layout: links-dealers
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: find-dealer
+        link:
+            id: cbuu8c2eibkma4bpqqpg
+            collectionid: web_pages
+            disabled: false
+        menu: links
+        menu_identifier: links/find-dealer
+        path: links/find-dealer
+        title: Найти дилера
+        weight: 200
+      title: Найти дилера
+      weight: 200
+    - identifier: lk
+      params:
+        action: new_window
+        depth: 0
+        design:
+            icon: user
+        identifier: lk
+        menu: links
+        menu_identifier: links/lk
+        path: links/lk
+        title: Личный кабинет
+        url: https://lk.exeed.ru/
+        weight: 300
+      title: Личный кабинет
+      url: https://lk.exeed.ru/
+      weight: 300
+    - identifier: instock-top
+      pageRef: content/cge1uoaeibkg73gjjrcg.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: shopping
+            layout: links-instock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: instock-top
+        link:
+            id: cge1uoaeibkg73gjjrcg
+            collectionid: web_pages
+            disabled: false
+        menu: links
+        menu_identifier: links/instock-top
+        path: links/instock-top
+        title: Автомобили в наличии
+        weight: 100
+      title: Автомобили в наличии
+      weight: 100
+main:
+    - identifier: become-dealers-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: become-dealers-hide
+        menu: main
+        menu_identifier: main/become-dealers-hide
+        parent: main/exeed
+        path: main/exeed/become-dealers-hide
+        url: '#'
+        weight: 520
+      parent: exeed
+      url: '#'
+      weight: 520
+    - identifier: become-a-dealer
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: become-a-dealer
+        menu: main
+        menu_identifier: main/become-a-dealer
+        parent: main/exeed/become-dealers-hide
+        path: main/exeed/become-dealers-hide/become-a-dealer
+        title: Стать дилером
+        url: /become-dealer/
+        weight: 521
+      parent: become-dealers-hide
+      title: Стать дилером
+      url: /become-dealer/
+      weight: 521
+    - identifier: contacts-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: contacts-hide
+        menu: main
+        menu_identifier: main/contacts-hide
+        parent: main/exeed
+        path: main/exeed/contacts-hide
+        url: '#'
+        weight: 540
+      parent: exeed
+      url: '#'
+      weight: 540
+    - identifier: contacts
+      pageRef: content/cbv2n62eibkma4bqcb50.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: contacts
+        link:
+            id: cbv2n62eibkma4bqcb50
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/contacts
+        parent: main/exeed/contacts-hide
+        path: main/exeed/contacts-hide/contacts
+        title: Контакты
+        weight: 541
+      parent: contacts-hide
+      title: Контакты
+      weight: 541
+    - identifier: models
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-models
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: models
+        menu: main
+        menu_identifier: main/models
+        path: main/models
+        title: Модели
+        url: '#'
+        weight: 200
+      title: Модели
+      url: '#'
+      weight: 200
+    - identifier: customers
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: customers
+        menu: main
+        menu_identifier: main/customers
+        path: main/customers
+        title: Покупателям
+        url: '#'
+        weight: 300
+      title: Покупателям
+      url: '#'
+      weight: 300
+    - identifier: test-drive
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: test-drive
+        menu: main
+        menu_identifier: main/test-drive
+        parent: main/customers/customers-test-drive-hiden
+        path: main/customers/customers-test-drive-hiden/test-drive
+        subtitle: Запись с сайта Эксид на тест-драйв
+        title: Записаться на тест-драйв
+        url: '#callkeeper'
+        weight: 321
+      parent: customers-test-drive-hiden
+      title: Записаться на тест-драйв
+      url: '#callkeeper'
+      weight: 321
+    - identifier: sberauto
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: sberauto
+        menu: main
+        menu_identifier: main/sberauto
+        parent: main/models
+        path: main/models/sberauto
+        subtitle: Купите новый Exeed не выходя из дома с выгодой до 480 000 р
+        title: Выбрать авто
+        url: https://sberauto.com/exeed?utm_source=exeed&utm_medium=importer&utm_campaign=from_exeed
+        weight: 290
+      parent: models
+      title: Выбрать авто
+      url: https://sberauto.com/exeed?utm_source=exeed&utm_medium=importer&utm_campaign=from_exeed
+      weight: 290
+    - identifier: owners
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: owners
+        menu: main
+        menu_identifier: main/owners
+        path: main/owners
+        title: Владельцам
+        url: '#'
+        weight: 400
+      title: Владельцам
+      url: '#'
+      weight: 400
+    - identifier: exeed
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeed
+        menu: main
+        menu_identifier: main/exeed
+        path: main/exeed
+        title: Мир EXEED
+        url: '#'
+        weight: 500
+      title: Мир EXEED
+      url: '#'
+      weight: 500
+    - identifier: exeed-service
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeed-service
+        menu: main
+        menu_identifier: main/exeed-service
+        parent: main/owners/service-order-hidden
+        path: main/owners/service-order-hidden/exeed-service
+        title: Записаться на сервис
+        url: '#callkeeper'
+        weight: 412
+      parent: service-order-hidden
+      title: Записаться на сервис
+      url: '#callkeeper'
+      weight: 412
+    - identifier: support
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: support
+        menu: main
+        menu_identifier: main/support
+        parent: main/owners
+        path: main/owners/support
+        url: '#'
+        weight: 420
+      parent: owners
+      url: '#'
+      weight: 420
+    - identifier: warranty
+      pageRef: content/cd2ke9qeibkkeq13mrlg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: warranty
+        link:
+            id: cd2ke9qeibkkeq13mrlg
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/warranty
+        parent: main/owners/owners-warranty-hide
+        path: main/owners/owners-warranty-hide/warranty
+        title: Гарантия EXEED
+        weight: 431
+      parent: owners-warranty-hide
+      title: Гарантийные условия
+      weight: 431
+    - identifier: maintenance-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: maintenance-hide
+        menu: main
+        menu_identifier: main/maintenance-hide
+        parent: main/owners
+        path: main/owners/maintenance-hide
+        weight: 424
+      parent: owners
+      weight: 424
+    - identifier: road-help-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: road-help-hide
+        menu: main
+        menu_identifier: main/road-help-hide
+        parent: main/owners
+        path: main/owners/road-help-hide
+        weight: 432
+      parent: owners
+      weight: 432
+    - identifier: news
+      pageRef: content/news/_index.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: news
+        link:
+            id: cbjvgcqeibkma4a13jp0
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/news
+        parent: main/exeed/world-exeed
+        path: main/exeed/world-exeed/news
+        title: Новости и события
+        weight: 512
+      parent: world-exeed
+      title: Новости
+      weight: 512
+    - identifier: world-exeed
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: world-exeed
+        menu: main
+        menu_identifier: main/world-exeed
+        parent: main/exeed
+        path: main/exeed/world-exeed
+        title: Мир EXEED
+        url: '#'
+        weight: 510
+      parent: exeed
+      title: Мир EXEED
+      url: '#'
+      weight: 510
+    - identifier: owner-service
+      pageRef: content/cbuuvaaeibkma4bpudsg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: owner-service
+        link:
+            id: cbuuvaaeibkma4bpudsg
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/owner-service
+        parent: main/owners/support
+        path: main/owners/support/owner-service
+        title: Официальный сервис
+        weight: 421
+      parent: support
+      title: Сервис и обслуживание
+      weight: 421
+    - identifier: customers-test-drive-hiden
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: customers-test-drive-hiden
+        menu: main
+        menu_identifier: main/customers-test-drive-hiden
+        parent: main/customers
+        path: main/customers/customers-test-drive-hiden
+        weight: 320
+      parent: customers
+      weight: 320
+    - identifier: owners-warranty-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: owners-warranty-hide
+        menu: main
+        menu_identifier: main/owners-warranty-hide
+        parent: main/owners
+        path: main/owners/owners-warranty-hide
+        weight: 430
+      parent: owners
+      weight: 430
+    - identifier: service-order-hidden
+      params:
+        action: new_window
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: service-order-hidden
+        menu: main
+        menu_identifier: main/service-order-hidden
+        parent: main/owners
+        path: main/owners/service-order-hidden
+        url: '#callkeeper'
+        weight: 411
+      parent: owners
+      url: '#callkeeper'
+      weight: 411
+    - identifier: maintenance
+      pageRef: content/ce8umjieibkv1534lku0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: maintenance
+        link:
+            id: ce8umjieibkv1534lku0
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/maintenance
+        parent: main/owners/maintenance-hide
+        path: main/owners/maintenance-hide/maintenance
+        title: Техническое обслуживание
+        weight: 425
+      parent: maintenance-hide
+      title: Техническое обслуживание
+      weight: 425
+    - identifier: road-assist
+      pageRef: content/ce9c8hqeibkv1535b330.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: road-assist
+        link:
+            id: ce9c8hqeibkv1535b330
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/road-assist
+        parent: main/owners/road-help-hide
+        path: main/owners/road-help-hide/road-assist
+        title: Помощь на дорогах
+        weight: 433
+      parent: road-help-hide
+      title: Помощь на дорогах
+      weight: 433
+    - identifier: technology-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: technology-hide
+        menu: main
+        menu_identifier: main/technology-hide
+        parent: main/exeed
+        path: main/exeed/technology-hide
+        weight: 524
+      parent: exeed
+      weight: 524
+    - identifier: technology
+      pageRef: content/cdrionieibkv157792ag.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: technology
+        link:
+            id: cdrionieibkv157792ag
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/technology
+        parent: main/exeed/technology-hide
+        path: main/exeed/technology-hide/technology
+        title: Технологии EXEED
+        weight: 525
+      parent: technology-hide
+      title: Технологии
+      weight: 525
+    - identifier: exeeders-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeeders-hide
+        menu: main
+        menu_identifier: main/exeeders-hide
+        parent: main/exeed
+        path: main/exeed/exeeders-hide
+        url: '#'
+        weight: 526
+      parent: exeed
+      url: '#'
+      weight: 526
+    - identifier: exeeders
+      pageRef: content/cemmhkieibkv151m8va0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeeders
+        link:
+            id: cemmhkieibkv151m8va0
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/exeeders
+        parent: main/exeed/exeeders-hide
+        path: main/exeed/exeeders-hide/exeeders
+        title: EXEEDERS
+        weight: 527
+      parent: exeeders-hide
+      title: Exeeders
+      weight: 527
+    - identifier: offers-hidden
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        identifier: offers-hidden
+        menu: main
+        menu_identifier: main/offers-hidden
+        parent: main/customers
+        path: main/customers/offers-hidden
+        url: '#'
+        weight: 345
+      parent: customers
+      url: '#'
+      weight: 345
+    - identifier: offers
+      params:
+        action: default
+        depth: 0
+        identifier: offers
+        menu: main
+        menu_identifier: main/offers
+        parent: main/customers/offers-hidden
+        path: main/customers/offers-hidden/offers
+        title: Специальные предложения
+        url: /offers/
+        weight: 346
+      parent: offers-hidden
+      title: Специальные предложения
+      url: /offers/
+      weight: 346
+    - identifier: kasko-hidden
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        identifier: kasko-hidden
+        menu: main
+        menu_identifier: main/kasko-hidden
+        parent: main/customers
+        path: main/customers/kasko-hidden
+        url: '#'
+        weight: 332
+      parent: customers
+      url: '#'
+      weight: 332
+    - identifier: kasko
+      params:
+        action: default
+        depth: 0
+        identifier: kasko
+        menu: main
+        menu_identifier: main/kasko
+        parent: main/customers/kasko-hidden
+        path: main/customers/kasko-hidden/kasko
+        title: Страхование
+        url: /kasko/
+        weight: 333
+      parent: kasko-hidden
+      title: Страхование
+      url: /kasko/
+      weight: 333
+    - identifier: exeed-finance-hidden
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        identifier: exeed-finance-hidden
+        menu: main
+        menu_identifier: main/exeed-finance-hidden
+        parent: main/customers
+        path: main/customers/exeed-finance-hidden
+        url: '#'
+        weight: 330
+      parent: customers
+      url: '#'
+      weight: 330
+    - identifier: exeed-finance
+      params:
+        action: default
+        depth: 0
+        identifier: exeed-finance
+        menu: main
+        menu_identifier: main/exeed-finance
+        parent: main/customers/exeed-finance-hidden
+        path: main/customers/exeed-finance-hidden/exeed-finance
+        title: Финансовые программы
+        url: /credit-offer/
+        weight: 331
+      parent: exeed-finance-hidden
+      title: Финансовые программы
+      url: /credit-offer/
+      weight: 331
+    - identifier: trade-in-hidden
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        identifier: trade-in-hidden
+        menu: main
+        menu_identifier: main/trade-in-hidden
+        parent: main/customers
+        path: main/customers/trade-in-hidden
+        url: '#'
+        weight: 334
+      parent: customers
+      url: '#'
+      weight: 334
+    - identifier: trade-in
+      pageRef: content/ch5panaeibkufq0sreh0.md
+      params:
+        action: default
+        depth: 0
+        identifier: trade-in
+        link:
+            id: ch5panaeibkufq0sreh0
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/trade-in
+        parent: main/customers/trade-in-hidden
+        path: main/customers/trade-in-hidden/trade-in
+        title: Калькулятор трейд-ин
+        weight: 335
+      parent: trade-in-hidden
+      title: Оценить trade-in
+      weight: 335
+    - identifier: online-shop-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            is_modify_protected: true
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: online-shop-hide
+        menu: main
+        menu_identifier: main/online-shop-hide
+        parent: main/owners
+        path: main/owners/online-shop-hide
+        url: '#'
+        weight: 434
+      parent: owners
+      url: '#'
+      weight: 434
+    - identifier: online-shop
+      params:
+        action: new_window
+        depth: 0
+        hoop:
+            is_modify_protected: true
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: online-shop
+        menu: main
+        menu_identifier: main/online-shop
+        parent: main/owners/online-shop-hide
+        path: main/owners/online-shop-hide/online-shop
+        title: Онлайн-магазин аксессуаров
+        url: https://shop.exeed.ru
+        weight: 435
+      parent: online-shop-hide
+      title: Онлайн-магазин аксессуаров
+      url: https://shop.exeed.ru
+      weight: 435
+    - identifier: corporate-sales-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: corporate-sales-hide
+        menu: main
+        menu_identifier: main/corporate-sales-hide
+        parent: main/customers
+        path: main/customers/corporate-sales-hide
+        url: '#'
+        weight: 347
+      parent: customers
+      url: '#'
+      weight: 347
+    - identifier: corporate-sales
+      pageRef: content/cfurqvaeibkg73na0t90.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: corporate-sales
+        link:
+            id: cfurqvaeibkg73na0t90
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/corporate-sales
+        parent: main/customers/corporate-sales-hide
+        path: main/customers/corporate-sales-hide/corporate-sales
+        title: Корпоративным клиентам
+        weight: 348
+      parent: corporate-sales-hide
+      title: Корпоративные продажи Exeed
+      weight: 348
+    - identifier: dealers-footer-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: dealers-footer-hide
+        menu: main
+        menu_identifier: main/dealers-footer-hide
+        parent: main/customers
+        path: main/customers/dealers-footer-hide
+        url: '#'
+        weight: 349
+      parent: customers
+      url: '#'
+      weight: 349
+    - identifier: dealers-footer
+      pageRef: content/cbuu8c2eibkma4bpqqpg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: dealers-footer
+        link:
+            id: cbuu8c2eibkma4bpqqpg
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/dealers-footer
+        parent: main/customers/dealers-footer-hide
+        path: main/customers/dealers-footer-hide/dealers-footer
+        title: Официальные дилеры
+        weight: 350
+      parent: dealers-footer-hide
+      title: Найти дилера
+      weight: 350
+    - identifier: lx
+      pageRef: content/cgpv602eibkh9kkccr80.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            is_modify_protected: true
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: lx
+        link:
+            id: cgpv602eibkh9kkccr80
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/lx
+        parent: main/models
+        path: main/models/lx
+        title: LX
+        weight: 250
+      parent: models
+      title: EXEED LX
+      weight: 250
+    - identifier: txl
+      pageRef: content/ch3se4aeibkufq0qk7qg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            is_modify_protected: true
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: txl
+        link:
+            id: ch3se4aeibkufq0qk7qg
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/txl
+        parent: main/models
+        path: main/models/txl
+        title: TXL
+        weight: 240
+      parent: models
+      title: EXEED TXL
+      weight: 240
+    - identifier: vx
+      pageRef: content/ch3sdqqeibkufq0qk6q0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            is_modify_protected: true
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: vx
+        link:
+            id: ch3sdqqeibkufq0qk6q0
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/vx
+        parent: main/models
+        path: main/models/vx
+        title: VX
+        weight: 220
+      parent: models
+      title: EXEED VX
+      weight: 220
+    - identifier: rx
+      pageRef: content/ch90c1aeibkufq0v60eg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: rx
+        link:
+            id: ch90c1aeibkufq0v60eg
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/rx
+        parent: main/models
+        path: main/models/rx
+        title: RX
+        weight: 230
+      parent: models
+      title: EXEED RX
+      weight: 230
+    - identifier: about-brand-hide
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-hide
+        identifier: about-brand-hide
+        menu: main
+        menu_identifier: main/about-brand-hide
+        parent: main/exeed
+        path: main/exeed/about-brand-hide
+        url: '#'
+        weight: 504
+      parent: exeed
+      url: '#'
+      weight: 504
+    - identifier: about-brand
+      pageRef: content/cbv2g42eibkma4bqbn20.md
+      params:
+        action: default
+        depth: 0
+        identifier: about-brand
+        link:
+            id: cbv2g42eibkma4bqbn20
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/about-brand
+        parent: main/exeed/about-brand-hide
+        path: main/exeed/about-brand-hide/about-brand
+        title: О бренде
+        weight: 505
+      parent: about-brand-hide
+      title: О бренде
+      weight: 505
+    - identifier: vx-fl
+      pageRef: content/clgb8saeibkll30155j0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: vx-fl
+        link:
+            id: clgb8saeibkll30155j0
+            collectionid: web_pages
+            disabled: false
+        menu: main
+        menu_identifier: main/vx-fl
+        parent: main/models
+        path: main/models/vx-fl
+        title: НОВЫЙ VX
+        weight: 210
+      parent: models
+      title: НОВЫЙ VX
+      weight: 210
+main2:
+    - identifier: models2
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu-models
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: models2
+        menu: main2
+        menu_identifier: main2/models2
+        path: main2/models2
+        title: Модели
+        url: '#'
+        weight: 200
+      title: Модели
+      url: '#'
+      weight: 200
+    - identifier: models-test-drive2
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: testdrive
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: models-test-drive2
+        menu: main2
+        menu_identifier: main2/models-test-drive2
+        parent: main2/models2
+        path: main2/models2/models-test-drive2
+        title: Запись на тест-драйв
+        url: '#callkeeper'
+        weight: 203
+      parent: models2
+      title: Запись на тест-драйв
+      url: '#callkeeper'
+      weight: 203
+    - identifier: models-dealers2
+      pageRef: content/cbuu8c2eibkma4bpqqpg.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: map
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: models-dealers2
+        link:
+            id: cbuu8c2eibkma4bpqqpg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/models-dealers2
+        parent: main2/models2
+        path: main2/models2/models-dealers2
+        title: Найти дилера
+        weight: 204
+      parent: models2
+      title: Найти дилера
+      weight: 204
+    - identifier: customers2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: customers2
+        menu: main2
+        menu_identifier: main2/customers2
+        path: main2/customers2
+        title: Покупателям
+        url: '#'
+        weight: 300
+      title: Покупателям
+      url: '#'
+      weight: 300
+    - identifier: calculate-kasko2
+      pageRef: content/cehvrnaeibkv150sfrp0.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: insurance
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: calculate-kasko2
+        link:
+            id: cehvrnaeibkv150sfrp0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/calculate-kasko2
+        parent: main2/customers2
+        path: main2/customers2/calculate-kasko2
+        title: Рассчитать КАСКО
+        weight: 302
+      parent: customers2
+      title: Страхование EXEED
+      weight: 302
+    - identifier: calculate-credit2
+      pageRef: content/cf0g9iqeibkv152sl8ag.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: calculator
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: calculate-credit2
+        link:
+            id: cf0g9iqeibkv152sl8ag
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/calculate-credit2
+        parent: main2/customers2
+        path: main2/customers2/calculate-credit2
+        title: Рассчитать кредит
+        weight: 303
+      parent: customers2
+      title: EXEED FINANCE
+      weight: 303
+    - identifier: buy2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: buy2
+        menu: main2
+        menu_identifier: main2/buy2
+        parent: main2/customers2
+        path: main2/customers2/buy2
+        title: ВЫБОР И ПОКУПКА
+        weight: 320
+      parent: customers2
+      title: ВЫБОР И ПОКУПКА
+      weight: 320
+    - identifier: offers2
+      pageRef: content/cbgjsgieibkma4c10vc0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: offers2
+        link:
+            id: cbgjsgieibkma4c10vc0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/offers2
+        parent: main2/customers2/buy2
+        path: main2/customers2/buy2/offers2
+        title: Специальные предложения
+        weight: 321
+      parent: buy2
+      title: Специальные предложения EXEED
+      weight: 321
+    - identifier: corporate-clients2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: corporate-clients2
+        menu: main2
+        menu_identifier: main2/corporate-clients2
+        parent: main2/customers2/buy2
+        path: main2/customers2/buy2/corporate-clients2
+        title: Корпоративным клиентам
+        url: /corporate-sales/#/?service=corporate
+        weight: 322
+      parent: buy2
+      title: Корпоративным клиентам
+      url: /corporate-sales/#/?service=corporate
+      weight: 322
+    - identifier: finance2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: finance2
+        menu: main2
+        menu_identifier: main2/finance2
+        parent: main2/customers2
+        path: main2/customers2/finance2
+        title: ФИНАНСЫ И УСЛУГИ
+        weight: 330
+      parent: customers2
+      title: ФИНАНСЫ И УСЛУГИ
+      weight: 330
+    - identifier: finance-programs2
+      pageRef: content/cf0g9iqeibkv152sl8ag.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: finance-programs2
+        link:
+            id: cf0g9iqeibkv152sl8ag
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/finance-programs2
+        parent: main2/customers2/finance2
+        path: main2/customers2/finance2/finance-programs2
+        title: Финансовые программы
+        weight: 331
+      parent: finance2
+      title: EXEED FINANCE
+      weight: 331
+    - identifier: kasko2
+      pageRef: content/cehvrnaeibkv150sfrp0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: kasko2
+        link:
+            id: cehvrnaeibkv150sfrp0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/kasko2
+        parent: main2/customers2/finance2
+        path: main2/customers2/finance2/kasko2
+        title: Страхование
+        weight: 333
+      parent: finance2
+      title: Страхование EXEED
+      weight: 333
+    - identifier: trade-in2
+      pageRef: content/cdtml4aeibkv157gn3d0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: trade-in2
+        link:
+            id: cdtml4aeibkv157gn3d0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/trade-in2
+        parent: main2/customers2/finance2
+        path: main2/customers2/finance2/trade-in2
+        title: Трейд-ин
+        weight: 334
+      parent: finance2
+      title: trade-in
+      weight: 334
+    - identifier: owners2
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu2-phones
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: owners2
+        menu: main2
+        menu_identifier: main2/owners2
+        path: main2/owners2
+        title: Владельцам
+        url: '#'
+        weight: 400
+      title: Владельцам
+      url: '#'
+      weight: 400
+    - identifier: owners-dealers2
+      pageRef: content/cbuu8c2eibkma4bpqqpg.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: map
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: owners-dealers2
+        link:
+            id: cbuu8c2eibkma4bpqqpg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/owners-dealers2
+        parent: main2/owners2
+        path: main2/owners2/owners-dealers2
+        title: Найти дилера
+        weight: 403
+      parent: owners2
+      title: Найти дилера
+      weight: 403
+    - identifier: service2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: service2
+        menu: main2
+        menu_identifier: main2/service2
+        parent: main2/owners2
+        path: main2/owners2/service2
+        title: Сервис
+        weight: 420
+      parent: owners2
+      title: Сервис
+      weight: 420
+    - identifier: official-service2
+      pageRef: content/cbuuvaaeibkma4bpudsg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: official-service2
+        link:
+            id: cbuuvaaeibkma4bpudsg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/official-service2
+        parent: main2/owners2/service2
+        path: main2/owners2/service2/official-service2
+        title: Официальный сервис
+        weight: 421
+      parent: service2
+      title: Сервис и обслуживание
+      weight: 421
+    - identifier: maintenance2
+      pageRef: content/ce8umjieibkv1534lku0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: maintenance2
+        link:
+            id: ce8umjieibkv1534lku0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/maintenance2
+        parent: main2/owners2/service2
+        path: main2/owners2/service2/maintenance2
+        title: Техническое обслуживание
+        weight: 422
+      parent: service2
+      title: Техническое обслуживание
+      weight: 422
+    - identifier: support2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: support2
+        menu: main2
+        menu_identifier: main2/support2
+        parent: main2/owners2
+        path: main2/owners2/support2
+        title: Поддержка
+        weight: 440
+      parent: owners2
+      title: Поддержка
+      weight: 440
+    - identifier: warranty2
+      pageRef: content/cd2ke9qeibkkeq13mrlg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: warranty2
+        link:
+            id: cd2ke9qeibkkeq13mrlg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/warranty2
+        parent: main2/owners2/support2
+        path: main2/owners2/support2/warranty2
+        title: Гарантия EXEED
+        weight: 441
+      parent: support2
+      title: Гарантийные условия
+      weight: 441
+    - identifier: road-assist2
+      pageRef: content/ce9c8hqeibkv1535b330.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: road-assist2
+        link:
+            id: ce9c8hqeibkv1535b330
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/road-assist2
+        parent: main2/owners2/support2
+        path: main2/owners2/support2/road-assist2
+        title: Помощь на дорогах
+        weight: 442
+      parent: support2
+      title: Помощь на дорогах
+      weight: 442
+    - identifier: exeed2
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu2-social
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeed2
+        menu: main2
+        menu_identifier: main2/exeed2
+        path: main2/exeed2
+        title: Мир EXEED
+        url: '#'
+        weight: 500
+      title: Мир EXEED
+      url: '#'
+      weight: 500
+    - identifier: exeed-dealers2
+      pageRef: content/cbuu8c2eibkma4bpqqpg.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: map
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeed-dealers2
+        link:
+            id: cbuu8c2eibkma4bpqqpg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/exeed-dealers2
+        parent: main2/exeed2
+        path: main2/exeed2/exeed-dealers2
+        title: Найти дилера
+        weight: 504
+      parent: exeed2
+      title: Найти дилера
+      weight: 504
+    - identifier: brand2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: brand2
+        menu: main2
+        menu_identifier: main2/brand2
+        parent: main2/exeed2
+        path: main2/exeed2/brand2
+        title: Бренд
+        weight: 520
+      parent: exeed2
+      title: Бренд
+      weight: 520
+    - identifier: become-dealer2
+      pageRef: content/ceberdieibkv153a0jag.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: become-dealer2
+        link:
+            id: ceberdieibkv153a0jag
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/become-dealer2
+        parent: main2/exeed2/brand2
+        path: main2/exeed2/brand2/become-dealer2
+        title: Стать дилером
+        weight: 521
+      parent: brand2
+      title: Стать дилером
+      weight: 521
+    - identifier: contacts2
+      pageRef: content/cbv2n62eibkma4bqcb50.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: contacts2
+        link:
+            id: cbv2n62eibkma4bqcb50
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/contacts2
+        parent: main2/exeed2/brand2
+        path: main2/exeed2/brand2/contacts2
+        title: Контакты
+        weight: 525
+      parent: brand2
+      title: Контакты
+      weight: 525
+    - identifier: technologies2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: technologies2
+        menu: main2
+        menu_identifier: main2/technologies2
+        parent: main2/exeed2
+        path: main2/exeed2/technologies2
+        title: Технологии
+        weight: 530
+      parent: exeed2
+      title: Технологии
+      weight: 530
+    - identifier: adas-technology2
+      pageRef: content/cdrl2cieibkv1579q0p0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: adas-technology2
+        link:
+            id: cdrl2cieibkv1579q0p0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/adas-technology2
+        parent: main2/exeed2/technologies2
+        path: main2/exeed2/technologies2/adas-technology2
+        title: Технологии комфорта
+        weight: 531
+      parent: technologies2
+      title: Технологии комфорта
+      weight: 531
+    - identifier: dynamics2
+      pageRef: content/cdrn5haeibkv157aslug.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: dynamics2
+        link:
+            id: cdrn5haeibkv157aslug
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/dynamics2
+        parent: main2/exeed2/technologies2
+        path: main2/exeed2/technologies2/dynamics2
+        title: Динамика
+        weight: 532
+      parent: technologies2
+      title: Динамика
+      weight: 532
+    - identifier: safety2
+      pageRef: content/cdrl2jaeibkv1579q0sg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: safety2
+        link:
+            id: cdrl2jaeibkv1579q0sg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/safety2
+        parent: main2/exeed2/technologies2
+        path: main2/exeed2/technologies2/safety2
+        title: Безопасность
+        weight: 533
+      parent: technologies2
+      title: Системы безопасности
+      weight: 533
+    - identifier: events2
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: events2
+        menu: main2
+        menu_identifier: main2/events2
+        parent: main2/exeed2
+        path: main2/exeed2/events2
+        title: События
+        weight: 540
+      parent: exeed2
+      title: События
+      weight: 540
+    - identifier: news2
+      pageRef: content/news/_index.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: news2
+        link:
+            id: cbjvgcqeibkma4a13jp0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/news2
+        parent: main2/exeed2/events2
+        path: main2/exeed2/events2/news2
+        title: Новости и события
+        weight: 541
+      parent: events2
+      title: Новости
+      weight: 541
+    - identifier: lx-2
+      pageRef: content/cgpv602eibkh9kkccr80.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: lx-2
+        link:
+            id: cgpv602eibkh9kkccr80
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/lx-2
+        parent: main2/models2
+        path: main2/models2/lx-2
+        title: LX
+        weight: 214
+      parent: models2
+      title: EXEED LX
+      weight: 214
+    - identifier: txl-2
+      pageRef: content/ch3se4aeibkufq0qk7qg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: txl-2
+        link:
+            id: ch3se4aeibkufq0qk7qg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/txl-2
+        parent: main2/models2
+        path: main2/models2/txl-2
+        title: TXL
+        weight: 213
+      parent: models2
+      title: EXEED TXL
+      weight: 213
+    - identifier: vx-2
+      pageRef: content/ch3sdqqeibkufq0qk6q0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: vx-2
+        link:
+            id: ch3sdqqeibkufq0qk6q0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/vx-2
+        parent: main2/models2
+        path: main2/models2/vx-2
+        title: VX
+        weight: 211
+      parent: models2
+      title: EXEED VX
+      weight: 211
+    - identifier: brand-about2
+      pageRef: content/cbv2g42eibkma4bqbn20.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: brand-about2
+        link:
+            id: cbv2g42eibkma4bqbn20
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/brand-about2
+        parent: main2/exeed2/brand2
+        path: main2/exeed2/brand2/brand-about2
+        title: О бренде
+        weight: 526
+      parent: brand2
+      title: О бренде
+      weight: 526
+    - identifier: exeed-lk2
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: personal
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeed-lk2
+        menu: main2
+        menu_identifier: main2/exeed-lk2
+        parent: main2/exeed2
+        path: main2/exeed2/exeed-lk2
+        title: Личный кабинет
+        url: https://lk.exeed.ru/
+        weight: 502
+      parent: exeed2
+      title: Личный кабинет
+      url: https://lk.exeed.ru/
+      weight: 502
+    - identifier: owners-call-service2
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: wrench
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: owners-call-service2
+        menu: main2
+        menu_identifier: main2/owners-call-service2
+        parent: main2/owners2
+        path: main2/owners2/owners-call-service2
+        title: Запись на сервис
+        url: '#callkeeper'
+        weight: 404
+      parent: owners2
+      title: Запись на сервис
+      url: '#callkeeper'
+      weight: 404
+    - identifier: customers-dealers2
+      pageRef: content/cbuu8c2eibkma4bpqqpg.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: map
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: customers-dealers2
+        link:
+            id: cbuu8c2eibkma4bpqqpg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/customers-dealers2
+        parent: main2/customers2
+        path: main2/customers2/customers-dealers2
+        title: Найти дилера
+        weight: 305
+      parent: customers2
+      title: Найти дилера
+      weight: 305
+    - identifier: rx-2
+      pageRef: content/ch90c1aeibkufq0v60eg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: rx-2
+        link:
+            id: ch90c1aeibkufq0v60eg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/rx-2
+        parent: main2/models2
+        path: main2/models2/rx-2
+        title: RX
+        weight: 212
+      parent: models2
+      title: EXEED RX
+      weight: 212
+    - identifier: calculate-trade-in2
+      pageRef: content/ch5panaeibkufq0sreh0.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: trade-in
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: calculate-trade-in2
+        link:
+            id: ch5panaeibkufq0sreh0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/calculate-trade-in2
+        parent: main2/customers2
+        path: main2/customers2/calculate-trade-in2
+        title: Калькулятор трейд-ин
+        weight: 304
+      parent: customers2
+      title: Оценить trade-in
+      weight: 304
+    - identifier: exeeders2
+      pageRef: content/cemmhkieibkv151m8va0.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeeders2
+        link:
+            id: cemmhkieibkv151m8va0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/exeeders2
+        parent: main2/exeed2/events2
+        path: main2/exeed2/events2/exeeders2
+        title: Клуб владельцев EXEEDERS
+        weight: 543
+      parent: events2
+      title: Exeeders
+      weight: 543
+    - identifier: compare-models2
+      pageRef: content/ch5ni4qeibkufq0sp86g.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: filters
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: compare-models2
+        link:
+            id: ch5ni4qeibkufq0sp86g
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/compare-models2
+        parent: main2/models2
+        path: main2/models2/compare-models2
+        title: Сравнить комплектации
+        weight: 205
+      parent: models2
+      title: Сравнение моделей
+      weight: 205
+    - identifier: app-mobile2
+      pageRef: content/mobile-application/_index.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: app-mobile2
+        link:
+            id: ckb9dtqeibkll344nj0g
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/app-mobile2
+        parent: main2/exeed2/brand2
+        path: main2/exeed2/brand2/app-mobile2
+        title: Мобильное приложение
+        weight: 527
+      parent: brand2
+      title: Мобильное приложение EXEED
+      weight: 527
+    - identifier: exeed-image2
+      pageRef: content/cidfekieibknttd6kcp0.md
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu2-image
+            media:
+                - id: cii1da2eibknttag0uq0
+                  collectionid: media
+                  disabled: false
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: exeed-image2
+        link:
+            id: cidfekieibknttd6kcp0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/exeed-image2
+        parent: main2/exeed2
+        path: main2/exeed2/exeed-image2
+        title: Конкурс «Звезды EXEED»
+        weight: 509
+      parent: exeed2
+      title: Звёзды EXEED
+      weight: 509
+    - identifier: models-instock2
+      pageRef: content/cge1uoaeibkg73gjjrcg.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: shopping
+            layout: menu-sideblock
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: models-instock2
+        link:
+            id: cge1uoaeibkg73gjjrcg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/models-instock2
+        parent: main2/models2
+        path: main2/models2/models-instock2
+        title: Автомобили в наличии
+        weight: 206
+      parent: models2
+      title: Автомобили в наличии
+      weight: 206
+    - identifier: service-offers2
+      pageRef: content/service-offers/_index.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: service-offers2
+        link:
+            id: ch38vj2eibkufq0q3nh0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/service-offers2
+        parent: main2/owners2/service2
+        path: main2/owners2/service2/service-offers2
+        title: Специальные предложения
+        weight: 427
+      parent: service2
+      title: Специальные предложения владельцам EXEED
+      weight: 427
+    - identifier: customers-image2
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu2-image
+            media:
+                - id: cjf3cqieibkjm22gu3mg
+                  collectionid: media
+                  disabled: false
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: customers-image2
+        menu: main2
+        menu_identifier: main2/customers-image2
+        parent: main2/customers2
+        path: main2/customers2/customers-image2
+        title: Калькулятор трейд-ин
+        url: /calculate-trade-in/
+        weight: 309
+      parent: customers2
+      title: Калькулятор трейд-ин
+      url: /calculate-trade-in/
+      weight: 309
+    - identifier: owners-image2
+      pageRef: content/clfminaeibkll37tgcmg.md
+      params:
+        action: default
+        depth: 0
+        design:
+            layout: menu2-image
+            media:
+                - id: clirtcaeibkll30c4jlg
+                  collectionid: media
+                  disabled: false
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: owners-image2
+        link:
+            id: clfminaeibkll37tgcmg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/owners-image2
+        parent: main2/owners2
+        path: main2/owners2/owners-image2
+        title: Автоконсьерж EXEED
+        weight: 409
+      parent: owners2
+      title: Автоконсьерж EXEED - доставка автомобиля на сервис
+      weight: 409
+    - identifier: press2
+      params:
+        action: new_window
+        depth: 0
+        identifier: press2
+        menu: main2
+        menu_identifier: main2/press2
+        parent: main2/exeed2/brand2
+        path: main2/exeed2/brand2/press2
+        title: Пресс-портал
+        url: https://press.exeed.ru/front/media/home
+        weight: 528
+      parent: brand2
+      title: Пресс-портал
+      url: https://press.exeed.ru/front/media/home
+      weight: 528
+    - identifier: owners-calc-to2
+      pageRef: content/cjo33oieibkll33qns90.md
+      params:
+        action: default
+        depth: 0
+        design:
+            icon: calculator
+            layout: menu-sideblock
+        identifier: owners-calc-to2
+        link:
+            id: cjo33oieibkll33qns90
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/owners-calc-to2
+        parent: main2/owners2
+        path: main2/owners2/owners-calc-to2
+        title: Калькулятор ТО
+        weight: 405
+      parent: owners2
+      title: Калькулятор ТО
+      weight: 405
+    - identifier: info2
+      params:
+        action: default
+        depth: 0
+        identifier: info2
+        menu: main2
+        menu_identifier: main2/info2
+        parent: main2/owners2
+        path: main2/owners2/info2
+        title: ПОЛЕЗНАЯ ИНФОРМАЦИЯ
+        weight: 450
+      parent: owners2
+      title: ПОЛЕЗНАЯ ИНФОРМАЦИЯ
+      weight: 450
+    - identifier: lk23
+      params:
+        action: new_window
+        depth: 0
+        identifier: lk23
+        menu: main2
+        menu_identifier: main2/lk23
+        parent: main2/owners2/info2
+        path: main2/owners2/info2/lk23
+        title: Личный кабинет
+        url: https://lk.exeed.ru/
+        weight: 452
+      parent: info2
+      title: Личный кабинет
+      url: https://lk.exeed.ru/
+      weight: 452
+    - identifier: calc-to2
+      pageRef: content/cjo33oieibkll33qns90.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: calc-to2
+        link:
+            id: cjo33oieibkll33qns90
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/calc-to2
+        parent: main2/owners2/service2
+        path: main2/owners2/service2/calc-to2
+        title: Рассчитать стоимость ТО
+        weight: 423
+      parent: service2
+      title: Калькулятор ТО
+      weight: 423
+    - identifier: owners-exeeders2
+      pageRef: content/cemmhkieibkv151m8va0.md
+      params:
+        action: default
+        depth: 0
+        identifier: owners-exeeders2
+        link:
+            id: cemmhkieibkv151m8va0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/owners-exeeders2
+        parent: main2/owners2/info2
+        path: main2/owners2/info2/owners-exeeders2
+        title: Клуб владельцев
+        weight: 451
+      parent: info2
+      title: Exeeders
+      weight: 451
+    - identifier: app2
+      pageRef: content/mobile-application/_index.md
+      params:
+        action: default
+        depth: 0
+        identifier: app2
+        link:
+            id: ckb9dtqeibkll344nj0g
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/app2
+        parent: main2/owners2/info2
+        path: main2/owners2/info2/app2
+        title: Мобильное приложение
+        weight: 453
+      parent: info2
+      title: Мобильное приложение EXEED
+      weight: 453
+    - identifier: instock2
+      pageRef: content/cge1uoaeibkg73gjjrcg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: instock2
+        link:
+            id: cge1uoaeibkg73gjjrcg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/instock2
+        parent: main2/customers2/buy2
+        path: main2/customers2/buy2/instock2
+        title: Автомобили в наличии
+        weight: 324
+      parent: buy2
+      title: Автомобили в наличии
+      weight: 324
+    - identifier: customer-compare2
+      pageRef: content/ch5ni4qeibkufq0sp86g.md
+      params:
+        action: default
+        depth: 0
+        identifier: customer-compare2
+        link:
+            id: ch5ni4qeibkufq0sp86g
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/customer-compare2
+        parent: main2/customers2/buy2
+        path: main2/customers2/buy2/customer-compare2
+        title: Сравнить комплектации
+        weight: 323
+      parent: buy2
+      title: Сравнение моделей
+      weight: 323
+    - identifier: vx-fl
+      pageRef: content/clgb8saeibkll30155j0.md
+      params:
+        action: default
+        depth: 0
+        identifier: vx-fl
+        link:
+            id: clgb8saeibkll30155j0
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/vx-fl
+        parent: main2/models2
+        path: main2/models2/vx-fl
+        title: НОВЫЙ VX
+        weight: 209
+      parent: models2
+      title: НОВЫЙ VX
+      weight: 209
+    - identifier: autoconcierge2
+      pageRef: content/clfminaeibkll37tgcmg.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: autoconcierge2
+        link:
+            id: clfminaeibkll37tgcmg
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/autoconcierge2
+        parent: main2/owners2/service2
+        path: main2/owners2/service2/autoconcierge2
+        title: Автоконсьерж EXEED
+        weight: 428
+      parent: service2
+      title: Автоконсьерж EXEED - доставка автомобиля на сервис
+      weight: 428
+    - identifier: feedback2
+      pageRef: content/cm04do2eibkll31h789g.md
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: feedback2
+        link:
+            id: cm04do2eibkll31h789g
+            collectionid: web_pages
+            disabled: false
+        menu: main2
+        menu_identifier: main2/feedback2
+        parent: main2/owners2/support2
+        path: main2/owners2/support2/feedback2
+        title: Обратная связь
+        weight: 443
+      parent: support2
+      title: Обратная связь по сервису
+      weight: 443
+    - identifier: accessories2
+      params:
+        action: default
+        depth: 0
+        hoop: {}
+        identifier: accessories2
+        menu: main2
+        menu_identifier: main2/accessories2
+        parent: main2/owners2
+        path: main2/owners2/accessories2
+        title: Аксессуары
+        weight: 430
+      parent: owners2
+      title: Аксессуары
+      weight: 430
+    - identifier: accessories-original2
+      params:
+        action: new_window
+        depth: 0
+        hoop: {}
+        identifier: accessories-original2
+        menu: main2
+        menu_identifier: main2/accessories-original2
+        parent: main2/owners2/accessories2
+        path: main2/owners2/accessories2/accessories-original2
+        title: Оригинальные аксессуары
+        url: https://shop.exeed.ru/
+        weight: 432
+      parent: accessories2
+      title: Оригинальные аксессуары
+      url: https://shop.exeed.ru/
+      weight: 432
+    - identifier: souvenirs2
+      params:
+        action: new_window
+        depth: 0
+        hoop: {}
+        identifier: souvenirs2
+        menu: main2
+        menu_identifier: main2/souvenirs2
+        parent: main2/owners2/accessories2
+        path: main2/owners2/accessories2/souvenirs2
+        title: Одежда и сувениры
+        url: https://shop.exeed.ru/catalog/owners/
+        weight: 433
+      parent: accessories2
+      title: Одежда и сувениры
+      url: https://shop.exeed.ru/catalog/owners/
+      weight: 433
+    - identifier: owners-online-shop2
+      params:
+        action: new_window
+        depth: 0
+        design:
+            icon: shopping
+            layout: menu-sideblock
+        identifier: owners-online-shop2
+        menu: main2
+        menu_identifier: main2/owners-online-shop2
+        parent: main2/owners2
+        path: main2/owners2/owners-online-shop2
+        title: Онлайн-магазин аксессуаров
+        url: https://shop.exeed.ru
+        weight: 406
+      parent: owners2
+      title: Онлайн-магазин аксессуаров
+      url: https://shop.exeed.ru
+      weight: 406
+    - identifier: shop-online2
+      params:
+        action: new_window
+        depth: 0
+        hoop: {}
+        identifier: shop-online2
+        menu: main2
+        menu_identifier: main2/shop-online2
+        parent: main2/owners2/accessories2
+        path: main2/owners2/accessories2/shop-online2
+        title: Онлайн-магазин
+        url: https://shop.exeed.ru/
+        weight: 431
+      parent: accessories2
+      title: Онлайн-магазин
+      url: https://shop.exeed.ru/
+      weight: 431
+social:
+    - identifier: vk
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: vk
+        menu: social
+        menu_identifier: social/vk
+        path: social/vk
+        title: vk
+        url: https://vk.com/exeedru
+        weight: 100
+      title: vk
+      url: https://vk.com/exeedru
+      weight: 100
+    - identifier: tg
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: tg
+        menu: social
+        menu_identifier: social/tg
+        path: social/tg
+        title: tg
+        url: https://t.me/exeedrussia
+        weight: 300
+      title: tg
+      url: https://t.me/exeedrussia
+      weight: 300
+    - identifier: youtube
+      params:
+        action: default
+        depth: 0
+        hoop:
+            source:
+                - cb6ksmaeibkpl3dtscbg
+        identifier: youtube
+        menu: social
+        menu_identifier: social/youtube
+        path: social/youtube
+        title: youtube
+        url: https://www.youtube.com/channel/UCvcyIs3g-WpafDNQToiWxow
+        weight: 400
+      title: youtube
+      url: https://www.youtube.com/channel/UCvcyIs3g-WpafDNQToiWxow
+      weight: 400

@@ -1,0 +1,5 @@
+{{- if templates.Exists (printf "partials/data/%s.html" .Slug) }}
+    {{- partial (printf "data/%s" .Slug) . -}}
+{{- else -}}
+    "JSON template not found"
+{{- end }}

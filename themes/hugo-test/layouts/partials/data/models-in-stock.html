@@ -1,0 +1,63 @@
+{{- $brands   := partial "utils/get-data" "brands" -}}
+{{- $models   := partial "utils/get-data" "models" -}}
+{{- $vehicles := (partial "utils/get-data" "vehicles") | default (partial "utils/get-data" "cars") -}}
+
+{{- $brandName := dict -}}
+{{- range $brands -}}
+  {{- $brandName = merge $brandName (dict .id .data.name) -}}
+{{- end -}}
+
+{{- $modelIdByName := dict -}}   {{/* name -> id */}}
+{{- range $models -}}
+  {{- $modelIdByName = merge $modelIdByName (dict .data.name .id) -}}
+{{- end -}}
+
+{{- $stock := dict -}}
+{{- range $vehicles -}}
+  {{- $mid := "" -}}
+
+  {{- with .data.model -}}
+    {{- if isset . "id" -}}
+      {{- $mid = printf "%v" (index . "id") -}}
+    {{- else -}}
+      {{- $mid = printf "%v" . -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- if not $mid -}} {{- with .data.model_slug -}} {{- $mid = printf "%v" . -}} {{- end -}} {{- end -}}
+  {{- if not $mid -}} {{- with .data.modelId    -}} {{- $mid = printf "%v" . -}} {{- end -}} {{- end -}}
+  {{- if not $mid -}} {{- with .data.model_id   -}} {{- $mid = printf "%v" . -}} {{- end -}} {{- end -}}
+
+  {{- if and (not $mid) (isset .data "name") -}}
+    {{- $mid = index $modelIdByName (printf "%v" .data.name) -}}
+  {{- end -}}
+
+  {{- if $mid -}}
+    {{- $stock = merge $stock (dict $mid true) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $out := slice -}}
+{{- range $models -}}
+  {{- if (index $stock .id) -}}
+    {{- $bid := "" -}}
+    {{- with .data.brand -}}
+      {{- if isset . "id" -}}
+        {{- $bid = printf "%v" (index . "id") -}}
+      {{- else -}}
+        {{- $bid = printf "%v" . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $bname := or (index $brandName $bid) $bid -}}
+
+    {{- $out = $out | append (dict
+          "name"     .data.name
+          "brand"    $bname
+          "id"       .id
+          "position" .data.position
+        ) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $out = sort $out "position" -}}
+{{- $out | jsonify -}}

@@ -1,0 +1,8 @@
+.git
+public
+resources
+node_modules
+*.exe
+*.log
+*.tmp
+.DS_Store

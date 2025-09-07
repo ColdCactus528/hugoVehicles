@@ -1,0 +1,28 @@
+{{- $brands := partial "utils/get-data" "brands" -}}
+{{- $models := partial "utils/get-data" "models" -}}
+
+{{- $brandName := dict -}}
+{{- range $brands -}}
+  {{- $brandName = merge $brandName (dict .id .data.name) -}}
+{{- end -}}
+
+{{- $out := slice -}}
+{{- range $models -}}
+  {{- $bid := "" -}}
+  {{- if isset .data.brand "id" -}}
+    {{- $bid = printf "%v" (index .data.brand "id") -}}
+  {{- else -}}
+    {{- $bid = printf "%v" .data.brand -}}
+  {{- end -}}
+  {{- $bname := or (index $brandName $bid) $bid -}}
+
+  {{- $out = $out | append (dict
+        "name"     .data.name
+        "brand"    $bname
+        "id"       .id
+        "position" .data.position
+      ) -}}
+{{- end -}}
+
+{{- $out = sort $out "position" -}}
+{{- $out | jsonify -}}
